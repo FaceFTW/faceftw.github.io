@@ -26,7 +26,10 @@ Maryland driver cut me off on the Capital Beltway, causing me to swerve defensiv
 totalling my car (no injuries thankfully). This led me into the wonderful world of car shopping while spending 2 hours
 commuting on the Metro, which is a _pain_.
 
-_**TODO**_ do I want to post the car pic?
+```image
+src="./car.webp", 523x493
+All my homies hate the American Legion Bridge
+```
 
 All things considered, I'm still happy with where the end of this year has led me and I'm looking forward to many
 things such as the work I will be doing at Verisign or the new adjustments to the home lab infrastructure which I'm 3D
@@ -68,7 +71,10 @@ most of the writing and pulling and merging of code by hand. Even the components
 Overall, I've been more comfortable to use AI in a _**limited capacity in my personal work**_, but I still have
 reservations.
 
-**TODO** insert shell screenshot
+```image
+src="./fraudshell.webp", 720x85
+Ultrakill Layer 8 Vibes
+```
 
 One of the biggest concerns I had with my AI usage is [cognitive debt](https://www.media.mit.edu/publications/your-brain-on-chatgpt/),
 a phenomenon where people who overuse AI tend to show decline in the skills that they replace with AI. I am only 25
@@ -152,7 +158,10 @@ look correct from a glance. With all of this, a bigger alarm that should be ring
 _quality_ of the newly generated data. How can they guarantee that the original training data is still clean if bad AI-
 generated research leaks into journals which are then used as training data? It's a [low background steel](https://en.wikipedia.org/wiki/Low-background_steel) problem.
 
-**TODO insert galactic algorithm meme here**
+```image
+src="./galactic_algorithm.webp", 375x507
+Nah, that sounds reasonable to implement in my STM32 with 32MB of RAM
+```
 
 I'm complaining and ranting a lot here. And I can take this in more political directions if I want to and yell "death
 to venture capitalism", yadda yadda. But it's not productive to the conversation about AI as a whole. And it doesn't
@@ -183,15 +192,15 @@ college). I always felt a "magic" to just going into a terminal and typing shit 
 don't understand; even now when I understand most of the output I still find it magical. _**The magic of learning the
 process and executing it is why I made my home lab in the most difficult way possible. That magic is why I choose to
 learn (even at a high level) about things I'm not entirely comfortable in. This magic is what makes my life
-+enjoyable+**_. I'm not going to let some dumbass on Twitter using some clanker chat-gippity grok sexy mode take that
-away from me and claim that engineering is solved. That being said, I can't deny the utility of AI. There are times 
-where I wish I could have asked a simple question to point me in the right direction. There are so many times where I'm 
-trying to debug a build error in a Nix derivation and I just wanted to paste the error into Claude and ask what GCC 
-change could have caused it. As much as I hate Anthropic, OpenAI, Microsoft, etc, _they are providing an arguably 
-useful service_.
+<u>enjoyable</u>**_. I'm not going to let some dumbass on Twitter using some clanker chat-gippity grok sexy mode take
+that away from me and claim that engineering is solved. That being said, I can't deny the utility of AI. There are
+times where I wish I could have asked a simple question to point me in the right direction. There are so many times
+where I'm trying to debug a build error in a Nix derivation and I just wanted to paste the error into Claude and ask
+what GCC change could have caused it. As much as I hate Anthropic, OpenAI, Microsoft, etc, _they are providing an
+arguably useful service_.
 
 So given this, I've made a general set of policies around how I will use AI for software development, both
-professionally (within employer rules) and personally:
+ professionally (within employer rules) and personally:
 
 - I'm only using AI if I'm stuck on something that isn't easy to fix. This does not include tedium.
 - When asking the AI, I'm gearing the prompt to point me in a direction that will get me unstuck.
@@ -212,5 +221,5 @@ adjust to whatever future happens with or without AI. I'm positioning myself for
 will be one hell of a year in that journey.
 
 > "Make it idiot-proof, and someone will breed a better idiot."
-<br/>
+> <br/>
 >    -- Oliver Elphick
