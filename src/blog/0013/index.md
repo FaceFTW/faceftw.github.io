@@ -17,7 +17,7 @@ This year I've been procrastinating on writing this post.
 
 A _lot_ has happened for me in 2026, more toward the end of the year. In March, I turned 25 years old. In September, I
 found out I had diet-based acid reflux that made me feel like shit for weeks until I adjusted. October marks the first
-anniversary of starting my home lab and the publishing of one of my longest posts [_One Must Imagine Sisyphus Happy_](https://faceftw.dev/blog/0012).
+anniversary of starting my home lab and the publishing of one of my longest posts: [_One Must Imagine Sisyphus Happy_](https://faceftw.dev/blog/0012).
 October was also when [I voluntarily left my job at Comcast](https://lnkd.in/p/eQ3yp3By) right after finishing a
 significant internal project; On the day before I left, [Comcast announced layoffs](https://www.phillyvoice.com/comcast-layoffs-philadelphia-restructuring/)
 which affected many parts of the organization including the team I worked on. In November, I started my new job at
