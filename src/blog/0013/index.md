@@ -4,7 +4,7 @@ excerpt: "A reflection on 2026, AI, and keeping myself sane"
 date: "2026-12-31"
 author: Alex Westerman
 slug: "0013"
-postThumbnail: "blog_thumb_0012.webp"
+postThumbnail: "blog_thumb_0013.webp"
 postThumbnailAlt: ""
 keywords: "artificial intelligence, ai, machine learning, ethics, reflection"
 ---
