@@ -7,20 +7,20 @@
 		"build": "eleventy"
 	},
 	"dependencies": {
-		"@11ty/eleventy": "4.0.0-alpha.10"
+		"@11ty/eleventy": "4.0.0-alpha.13"
 	},
 	"devDependencies": {
 		"@11ty/eleventy-img": "7.1.1",
-		"@11ty/eleventy-plugin-rss": "3.1.0",
-		"@biomejs/biome": "^2.6.3",
-		"@tailwindcss/postcss": "4.3.3",
-		"@types/node": "26.6.6",
-		"html-minifier-terser": "7.2.0",
+		"@11ty/eleventy-plugin-rss": "4.0.1",
+		"@biomejs/biome": "^2.6.12",
+		"@tailwindcss/postcss": "4.3.5",
+		"@types/node": "26.6.12",
+		"html-minifier-terser": "8.0.0",
 		"luxon": "3.7.2",
-		"markdown-it": "15.0.3",
-		"postcss": "8.5.32",
-		"shiki": "4.5.0",
-		"tailwindcss": "4.3.3",
-		"typescript": "7.0.2"
+		"markdown-it": "15.2.2",
+		"postcss": "8.5.35",
+		"shiki": "4.8.2",
+		"tailwindcss": "4.3.5",
+		"typescript": "7.1.2"
 	}
 }
