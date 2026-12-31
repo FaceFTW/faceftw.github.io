@@ -233,7 +233,7 @@ generate videos of skinwalkers. I'd rather pick up a pencil and make a shit draw
 have a chatbot generate something in "studious ghiblee" style. I like making things and breaking shit, even if some parts are tedious or the final product is a mess. I will always be proud of (most) of my work, if not the effort I put
 behind making it what it is.
 
-```Editor's Note
+```editorial
 If you want an example of work that I'm not proud of but was still happy about the time spent on it, take a look at
 [OpenCryptoBench](https://github.com/FaceFTW/OpenCryptoBench).
 
